@@ -1,0 +1,4 @@
+# Machine-specific config. Not tracked in git.
+# Host: arch VM on Proxmox, streamed via Sunshine/Moonlight.
+
+monitor = Virtual-1,1920x1440@60,0x0,1.1
